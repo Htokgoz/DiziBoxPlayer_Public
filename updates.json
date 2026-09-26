@@ -1,6 +1,6 @@
 {
-  "versionCode": 2,
-  "versionName": "1.1",
-  "notes": "Uygulama içi güncelleme bildirimi ve doğrudan APK indirme bağlantısı eklendi.",
-  "apkUrl": "https://github.com/Htokgoz/DiziBoxPlayer_Public/releases/download/v1.1/DiziBoxPlayer-1.1.apk"
+  "versionCode": 3,
+  "versionName": "1.2",
+  "notes": "Yayın oynatma ve Google Cast kararlılığı artırıldı, alternatif kaynak çözücüleri ve hata toleransı iyileştirildi.",
+  "apkUrl": "https://github.com/Htokgoz/DiziBoxPlayer_Public/releases/download/v1.2/DiziBoxPlayer-1.2.apk"
 }
