@@ -1,6 +1,6 @@
 {
-  "versionCode": 4,
-  "versionName": "1.3",
-  "notes": "Duraklatma sonrası takılma sorunu giderildi; otomatik bağlantı/kaynak tazeleme ve akıllı takılma algılayıcısı eklendi.",
-  "apkUrl": "https://github.com/Htokgoz/DiziBoxPlayer_Public/releases/download/v1.3/DiziBoxPlayer-1.3.apk"
+  "versionCode": 5,
+  "versionName": "1.4",
+  "notes": "ExoPlayer OkHttpDataSource ve alan adı kapsamlı çerez yönetimi eklendi; oynatıcı mimarisi modülerleştirildi ve kararlılık iyileştirildi.",
+  "apkUrl": "https://github.com/Htokgoz/DiziBoxPlayer_Public/releases/download/v1.4/DiziBoxPlayer-1.4.apk"
 }
