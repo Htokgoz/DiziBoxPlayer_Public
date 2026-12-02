@@ -1,6 +1,6 @@
 {
-  "versionCode": 5,
-  "versionName": "1.4",
-  "notes": "ExoPlayer OkHttpDataSource ve alan adı kapsamlı çerez yönetimi eklendi; oynatıcı mimarisi modülerleştirildi ve kararlılık iyileştirildi.",
-  "apkUrl": "https://github.com/Htokgoz/DiziBoxPlayer_Public/releases/download/v1.4/DiziBoxPlayer-1.4.apk"
+  "versionCode": 6,
+  "versionName": "1.5",
+  "notes": "Yeni Diziler, Beklenen / Eklenen Diziler sekmeleri ile Yıl, IMDb puanı ve sıralama filtresi eklendi.",
+  "apkUrl": "https://github.com/Htokgoz/DiziBoxPlayer_Public/releases/download/v1.5/DiziBoxPlayer-1.5.apk"
 }
