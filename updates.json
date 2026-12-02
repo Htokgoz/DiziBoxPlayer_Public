@@ -1,6 +1,6 @@
 {
-  "versionCode": 6,
-  "versionName": "1.5",
-  "notes": "Yeni Diziler, Beklenen / Eklenen Diziler sekmeleri ile Yıl, IMDb puanı ve sıralama filtresi eklendi.",
-  "apkUrl": "https://github.com/Htokgoz/DiziBoxPlayer_Public/releases/download/v1.5/DiziBoxPlayer-1.5.apk"
+  "versionCode": 7,
+  "versionName": "1.6",
+  "notes": "2 aşamalı kompakt filtre çekmecesi (Yıl, IMDb, Tür, Ülke, Sıralama), sinematik tema tokenları, iskelet yükleme ekranları ve geliştirilmiş TV kumanda odak deneyimi eklendi.",
+  "apkUrl": "https://github.com/Htokgoz/DiziBoxPlayer_Public/releases/download/v1.6/DiziBoxPlayer-1.6.apk"
 }
